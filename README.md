@@ -55,7 +55,7 @@ This is the part of my journey I care about most:
 
 📚 Currently Building Toward
 
-Certs: CompTIA A+ / Network+ / Security+
+Certs: Comptia Network+ / Security+
 Microsoft AZ-900, AI-900, SC-900, SC-200
 
 Hands-on platforms: TryHackMe (Cybersecurity 101, Pre-Security and SOC Level 1 paths), LetsDend (SOC Fundamentals), Immersive Labs (Fundamentals, Defensive Security Operations, Human Connection Challenge), PortSwigger Web Security Academy
