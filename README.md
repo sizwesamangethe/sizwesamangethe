@@ -10,7 +10,7 @@ I'm curious and I enjoy breaking down of how systems work, solving technical pro
 
 🔐 Career Focus
 
-Working toward a role as a SOC Analyst (Tier 1), with IT support as a secondary path. Drawn to defensive security - monitoring, threat dection, and incident response.
+Working toward a role as a Junior SOC Analyst (Tier 1), GRC/IT Audit with IT support as a secondary path. Drawn to defensive security - monitoring, threat dection, and incident response.
 
 Primary: SOC Analyst (Tier 1), with a Blue Team Mindset
 
