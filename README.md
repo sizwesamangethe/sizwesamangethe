@@ -6,7 +6,7 @@ I'm a systems development graduate who builds web application, then learns how t
 
 Knowing how an web application is written, helps me to see how it can be attacked and what it looks like in logs, makes it so easy about how to write safer codes. 
 
-I'm curious and I enjoy breaking down of how systems work, solving technical problems, and building real-world IT experience (skills).
+I'm curious and I enjoy breaking down of how systems work, solving technical problems step by step, and building real-world IT experience (skills).
 
 🔐 Career Focus
 
